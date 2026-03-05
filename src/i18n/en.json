@@ -1,0 +1,280 @@
+{
+    "header": {
+        "tagline": "Smart Money Manager",
+        "viewProfile": "View Profile",
+        "myProfile": "My Profile",
+        "settings": "Settings",
+        "logout": "Sign Out",
+        "signingOut": "Signing Out...",
+        "dashboard": "Dashboard",
+        "transactions": "Transactions",
+        "addNewLoan": "Add New Loan"
+    },
+    "bottomNav": {
+        "home": "Home",
+        "loans": "Loans",
+        "addLoan": "Add Loan",
+        "reports": "Reports",
+        "settings": "Settings"
+    },
+    "dashboard": {
+        "loadingTitle": "Loading your dashboard...",
+        "loadingSubtitle": "Fetching your latest data",
+        "goodMorning": "Good Morning",
+        "goodAfternoon": "Good Afternoon",
+        "goodEvening": "Good Evening",
+        "portfolioOverview": "Here’s your lending portfolio overview",
+        "totalLent": "Total Lent",
+        "totalReceived": "Total Received",
+        "pendingDues": "Pending Dues",
+        "interestEarned": "Interest Earned",
+        "active": "active",
+        "completed": "completed",
+        "totalInterest": "Total interest",
+        "overdueAlertTitle": "Overdue Payments Alert",
+        "overdueAlertText": "You have {{count}} overdue payments requiring immediate attention.",
+        "viewOverdue": "View Overdue",
+        "upcomingPayments": "Upcoming Payments",
+        "next7Days": "Due in the next 7 days",
+        "allClear": "All Clear! 🎉",
+        "noPayments": "No payments due in the next 7 days.",
+        "portfolioSummary": "Portfolio Summary",
+        "activeLoans": "Active Loans",
+        "completedLoans": "Completed",
+        "successRate": "Success Rate",
+        "progress": "Great progress!",
+        "overdue": "Overdue"
+    },
+    "transactions": {
+        "searchPlaceholder": "Search by borrower name...",
+        "filterByStatus": "Filter by Status",
+        "filterAll": "All",
+        "filterPending": "Pending",
+        "filterPaid": "Paid",
+        "filterOverdue": "Overdue",
+        "loading": "Loading transactions...",
+        "noTransactions": "No transactions found"
+    },
+    "profile": {
+        "title": "My Profile",
+        "subtitle": "Manage your account information",
+        "editProfile": "Edit Profile",
+        "formHeading": "Personal Information",
+        "fullName": "Full Name",
+        "email": "Email Address",
+        "emailNote": "Email cannot be changed",
+        "phone": "Phone Number",
+        "business": "Business Name (Optional)",
+        "address": "Address (Optional)",
+        "placeholders": {
+            "fullName": "Enter your full name",
+            "phone": "Enter your phone number",
+            "business": "Enter your business name",
+            "address": "Enter your address"
+        },
+        "stats": {
+            "totalLoans": "Total Loans",
+            "totalLent": "Total Lent",
+            "received": "Received",
+            "activeLoans": "Active Loans",
+            "memberSince": "Member since"
+        },
+        "buttons": {
+            "cancel": "Cancel",
+            "saveChanges": "Save Changes",
+            "saving": "Saving..."
+        },
+        "messages": {
+            "success": "Profile updated successfully!",
+            "loading": "Loading profile...",
+            "fullNameRequired": "Full name is required"
+        }
+    },
+    "settings": {
+        "title": "Settings",
+        "subtitle": "Manage your account and app preferences",
+        "sections": {
+            "profile": "Profile Information",
+            "preferences": "App Preferences",
+            "data": "Data Management"
+        },
+        "labels": {
+            "fullName": "Name / Business Name",
+            "fullNamePlaceholder": "Enter your name or business name",
+            "phone": "Mobile Number",
+            "phonePlaceholder": "Enter your mobile number",
+            "reminderInterval": "Reminder Interval",
+            "reminder3": "3 days before due date",
+            "reminder1": "1 day before due date",
+            "reminder7": "7 days before due date",
+            "enableDefaultReminders": "Enable Default Reminders",
+            "enableDefaultRemindersNote": "Auto-enable WhatsApp reminders for new loans.",
+            "backupTitle": "Backup Your Data",
+            "backupNote": "Download all your loans and profile data securely."
+        },
+        "buttons": {
+            "downloadBackup": "Download Backup",
+            "saveChanges": "Save Changes",
+            "saving": "Saving...",
+            "saved": "Saved Successfully!",
+            "signOut": "Sign Out",
+            "signingOut": "Signing Out..."
+        },
+        "messages": {
+            "loading": "Loading settings..."
+        }
+    },
+    "reports": {
+        "title": "Reports & Analytics",
+        "subtitle": "Track your lending performance and insights",
+        "monthlySummary": "Monthly Summary",
+        "monthlySub": "Money lent vs received over time",
+        "loanStatus": "Loan Status",
+        "currentStats": "Current distribution",
+        "noData": "No transaction data available",
+        "receive": "Receive",
+        "pending": "Pending",
+        "overdue": "Overdue",
+        "totalLent": "Total Lent",
+        "amountReceived": "Amount Received",
+        "pendingDues": "Pending Dues",
+        "activeLoans": "Active Loans",
+        "collectionRate": "Collection Rate",
+        "outstanding": "Outstanding",
+        "avgLoanAmount": "Avg. Loan Amount",
+        "outstandingOfTotal": "of total lent pending",
+        "receivedOfTotal": "of total lent received",
+        "perTransaction": "per transaction",
+        "receiveInfo": "Receive Information",
+        "pendingInfo": "Pending Information",
+        "overdueInfo": "Overdue Information"
+    },
+    "transactionCard": {
+        "due": "Due",
+        "outstanding": "Outstanding Balance",
+        "totalPaid": "Total Paid",
+        "interest": "Interest",
+        "status": {
+            "Paid": "Paid",
+            "Pending": "Pending",
+            "Overdue": "Overdue"
+        }
+    },
+    "transactionDetail": {
+        "header": {
+            "loanDetails": "Loan Details"
+        },
+        "summary": {
+            "principalAmount": "Principal Amount",
+            "totalAmount": "Total Amount",
+            "interestAmount": "Interest Amount",
+            "interestRate": "Interest Rate"
+        },
+        "details": {
+            "borrower": "Borrower",
+            "phone": "Phone",
+            "principalAmount": "Principal Amount",
+            "interestRate": "Interest Rate",
+            "interestType": "Interest Type",
+            "startDate": "Start Date",
+            "dueDate": "Due Date",
+            "paymentType": "Payment Type",
+            "notes": "Notes"
+        },
+        "modal": {
+            "title": "Add Payment Entry",
+            "amountReceived": "Amount Received",
+            "amountPlaceholder": "Enter amount",
+            "paymentDate": "Payment Date",
+            "max": "Max",
+            "cancel": "Cancel",
+            "addPayment": "Add Payment",
+            "adding": "Adding...",
+            "errorInvalidAmount": "Please enter a valid amount",
+            "errorExceedsAmount": "Amount cannot exceed"
+        },
+        "ledger": {
+            "title": "Transaction Ledger",
+            "date": "Date",
+            "particulars": "Particulars",
+            "out": "Out",
+            "in": "In",
+            "balance": "Balance",
+            "loanDisbursed": "Loan Disbursed",
+            "paymentReceived": "Payment Received",
+            "interestTillDate": "Interest Till Date",
+            "totalBalance": "Total Balance"
+        },
+        "actions": {
+            "addPaymentEntry": "Add Payment Entry",
+            "markAsPaid": "Mark as Fully Paid",
+            "sendWhatsApp": "Send WhatsApp Reminder"
+        },
+        "status": {
+            "loading": "Loading transaction details...",
+            "notFound": "Transaction not found",
+            "backToTransactions": "Back to Transactions"
+        },
+        "whatsapp": {
+            "message": "Hi {{name}}, this is a reminder from {{lender}}. Your remaining balance is {{balance}} for the loan of {{amount}} taken on {{date}}. Due date is {{dueDate}}. Please pay on time."
+        }
+    },
+    "add": {
+        "title": "New Loan Entry",
+        "subtitle": "Record a new loan with interest calculation",
+        "sections": {
+            "borrower": "Borrower Details",
+            "loan": "Loan Details"
+        },
+        "fields": {
+            "name": "Borrower Name",
+            "phone": "Mobile Number",
+            "photo": "Security / Item Photo",
+            "amount": "Amount Lent",
+            "rate": "Interest Rate (%)",
+            "cycle": "Interest Cycle",
+            "startDate": "Start Date",
+            "dueDate": "Due Date",
+            "paymentType": "Payment Type",
+            "notes": "Additional Notes"
+        },
+        "placeholders": {
+            "phone": "+91 98765XXXXX",
+            "notes": "Add any additional details about this loan..."
+        },
+        "buttons": {
+            "uploadPhoto": "Upload from Gallery",
+            "takePhoto": "Take Photo with Camera",
+            "changePhoto": "Change Photo",
+            "whatsapp": "Send WhatsApp Acknowledgment",
+            "addAnother": "Add Another Transaction",
+            "goHome": "Go to Dashboard",
+            "save": "Save Transaction",
+            "saving": "Saving Transaction..."
+        },
+        "errors": {
+            "nameRequired": "Borrower name is required",
+            "phoneRequired": "Phone number is required",
+            "amountRequired": "Amount is required",
+            "amountInvalid": "Amount must be greater than 0",
+            "startRequired": "Start date is required",
+            "dueRequired": "Due date is required"
+        },
+        "summary": {
+            "title": "Loan Summary",
+            "days": "Total Days",
+            "totalInterest": "Total Interest",
+            "payable": "Total Payable"
+        },
+        "success": {
+            "title": "Transaction Saved!",
+            "subtitle": "The loan has been successfully recorded"
+        }
+    },
+    "overdue": {
+        "title": "Overdue Payments",
+        "loading": "Loading overdue payments...",
+        "noOverdueTitle": "No Overdue Payments 🎯",
+        "noOverdueSub": "Great job! All payments are up to date."
+    }
+}

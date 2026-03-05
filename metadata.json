@@ -1,0 +1,5 @@
+{
+  "name": "LenDen: Digital Lending Ledger",
+  "description": "A modern digital ledger to help users track lendings, repayments, interest, and send WhatsApp reminders. It replaces the traditional bahi-khata with a simple, clean, and powerful interface.",
+  "requestFramePermissions": []
+}

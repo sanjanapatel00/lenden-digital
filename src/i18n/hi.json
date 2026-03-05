@@ -1,0 +1,282 @@
+{
+    "header": {
+        "tagline": "स्मार्ट मनी मैनेजर",
+        "viewProfile": "प्रोफ़ाइल देखें",
+        "myProfile": "मेरी प्रोफ़ाइल",
+        "settings": "सेटिंग्स",
+        "logout": "लॉग आउट",
+        "signingOut": "लॉग आउट हो रहा है...",
+        "dashboard": "डैशबोर्ड",
+        "transactions": "लेन–देन",
+        "addNewLoan": "नया लोन जोड़ें"
+    },
+    "bottomNav": {
+        "home": "होम",
+        "loans": "लोन",
+        "addLoan": "लोन जोड़ें",
+        "reports": "रिपोर्ट्स",
+        "settings": "सेटिंग्स"
+    },
+    "dashboard": {
+        "loadingTitle": "डैशबोर्ड लोड हो रहा है...",
+        "loadingSubtitle": "आपका डेटा लिया जा रहा है",
+        "goodMorning": "गुड मॉर्निंग",
+        "goodAfternoon": "गुड आफ्टरनून",
+        "goodEvening": "गुड ईवनिंग",
+        "portfolioOverview": "यह आपके लोन का पूरा सार है",
+        "totalLent": "कुल दिया हुआ",
+        "totalReceived": "कुल वापस मिला",
+        "pendingDues": "बाकी रकम",
+        "interestEarned": "कमाया गया ब्याज",
+        "overdue": "लेट भुगतान",
+        "active": "चल रहे",
+        "completed": "पूरा ",
+        "totalInterest": "कुल ब्याज",
+        "overdueAlertTitle": "देरी से आने वाला भुगतान अलर्ट",
+        "overdueAlertText": "आपके {{count}} भुगतान लेट हैं। कृपया जल्दी कार्रवाई करें।",
+        "viewOverdue": "लेट भुगतान देखें",
+        "upcomingPayments": "आने वाले भुगतान",
+        "next7Days": "अगले 7 दिनों में देय",
+        "allClear": "सब ठीक है! 🎉",
+        "noPayments": "अगले 7 दिनों में कोई भुगतान नहीं है।",
+        "portfolioSummary": "कुल जानकारी",
+        "activeLoans": "चल रहे लोन",
+        "completedLoans": "पूरे हुए लोन",
+        "successRate": "सफलता दर",
+        "progress": "बहुत अच्छा कर रहे हैं!"
+    },
+    "transactions": {
+        "searchPlaceholder": "नाम से खोजें...",
+        "filterByStatus": "स्टेटस के अनुसार फ़िल्टर करें",
+        "filterAll": "सब",
+        "filterPending": "पेंडिंग",
+        "filterPaid": "पूरा भुगतान ",
+        "filterOverdue": "लेट",
+        "loading": "ट्रांज़ैक्शन लोड हो रहे हैं...",
+        "noTransactions": "कोई ट्रांज़ैक्शन नहीं मिला"
+    },
+    "profile": {
+        "title": "मेरा प्रोफाइल",
+        "subtitle": "अपनी अकाउंट जानकारी मैनेज करें",
+        "editProfile": "प्रोफाइल एडिट करें",
+        "formHeading": "व्यक्तिगत जानकारी",
+        "fullName": "पूरा नाम",
+        "email": "ईमेल पता",
+        "emailNote": "ईमेल बदला नहीं जा सकता",
+        "phone": "मोबाइल नंबर",
+        "business": "बिजनेस का नाम (ऑप्शनल)",
+        "address": "पता (ऑप्शनल)",
+        "placeholders": {
+            "fullName": "अपना पूरा नाम लिखें",
+            "phone": "अपना मोबाइल नंबर लिखें",
+            "business": "अपना बिजनेस नाम लिखें",
+            "address": "अपना पता लिखें"
+        },
+        "stats": {
+            "totalLoans": "कुल लोन",
+            "totalLent": "कुल दिया हुआ",
+            "received": "कुल मिला हुआ",
+            "activeLoans": "चल रहे लोन",
+            "memberSince": "से सदस्य"
+        },
+        "buttons": {
+            "cancel": "रद्द करें",
+            "saveChanges": "सेव करें",
+            "saving": "सेव हो रहा है..."
+        },
+        "messages": {
+            "success": "प्रोफाइल सफलतापूर्वक अपडेट हो गया!",
+            "loading": "प्रोफाइल लोड हो रहा है...",
+            "fullNameRequired": "पूरा नाम जरूरी है"
+        }
+    },
+    "settings": {
+        "title": "सेटिंग्स",
+        "subtitle": "अपने अकाउंट और ऐप की सेटिंग्स मैनेज करें",
+        "sections": {
+            "profile": "प्रोफाइल जानकारी",
+            "preferences": "ऐप प्रेफ़रेंसेस",
+            "data": "डेटा मैनेजमेंट"
+        },
+        "labels": {
+            "fullName": "नाम / बिजनेस नाम",
+            "fullNamePlaceholder": "अपना नाम या बिजनेस नाम लिखें",
+            "phone": "मोबाइल नंबर",
+            "phonePlaceholder": "अपना मोबाइल नंबर लिखें",
+            "reminderInterval": "रिमाइंडर अंतराल",
+            "reminder3": "द्यू डेट से 3 दिन पहले",
+            "reminder1": "द्यू डेट से 1 दिन पहले",
+            "reminder7": "द्यू डेट से 7 दिन पहले",
+            "enableDefaultReminders": "डिफ़ॉल्ट रिमाइंडर चालू करें",
+            "enableDefaultRemindersNote": "नए लोन के लिए WhatsApp रिमाइंडर अपने आप चालू होंगे।",
+            "backupTitle": "अपना डेटा बैकअप करें",
+            "backupNote": "अपने सभी लोन और प्रोफाइल डेटा को सुरक्षित फ़ाइल में डाउनलोड करें।"
+        },
+        "buttons": {
+            "downloadBackup": "बैकअप डाउनलोड करें",
+            "saveChanges": "परिवर्तन सेव करें",
+            "saving": "सेव हो रहा है...",
+            "saved": "सफलतापूर्वक सेव हुआ!",
+            "signOut": "साइन आउट",
+            "signingOut": "साइन आउट हो रहा है..."
+        },
+        "messages": {
+            "loading": "सेटिंग्स लोड हो रही हैं..."
+        }
+    },
+    "reports": {
+        "title": "रिपोर्ट्स और जांच",
+        "subtitle": "अपने उधार और लेन-देन का प्रदर्शन देखें",
+        "monthlySummary": "महीने का हिसाब",
+        "monthlySub": "हर महीने दिया और प्राप्त किया गया पैसा",
+        "loanStatus": "लोन स्थिति",
+        "currentStats": "आपके लोन का मौजूदा वितरण",
+        "noData": "कोई लेन-देन डेटा उपलब्ध नहीं",
+        "receive": "प्राप्त",
+        "pending": "बाकी",
+        "overdue": "लेट भुगतान",
+        "receiveInfo": "प्राप्त जानकारी",
+        "pendingInfo": "बाकी जानकारी",
+        "overdueInfo": "लेट भुगतान जानकारी",
+        "totalLent": "कुल दिया गया",
+        "amountReceived": "कुल प्राप्त",
+        "pendingDues": "बाकी रकम",
+        "activeLoans": "सक्रिय लोन",
+        "collectionRate": "कलेक्शन रेट",
+        "outstanding": "बकाया",
+        "avgLoanAmount": "औसत लोन रकम",
+        "outstandingOfTotal": "कुल दिए गए में से बाकी",
+        "receivedOfTotal": "कुल दिए गए में से प्राप्त",
+        "perTransaction": "प्रति लेन-देन",
+        "moneylent": "रकम",
+        "totalLentpending": "कुल दिया गया बाकी"
+    },
+    "transactionCard": {
+        "due": "नियत तारीख",
+        "outstanding": "बकाया रकम",
+        "totalPaid": "कुल भुगतान",
+        "interest": "इंटरेस्ट",
+        "status": {
+            "Paid": "पूरा भुगतान",
+            "Pending": "पेंडिंग",
+            "Overdue": "लेट भुगतान"
+        }
+    },
+    "transactionDetail": {
+        "header": {
+            "loanDetails": "लोन की जानकारी"
+        },
+        "summary": {
+            "principalAmount": "असली रकम",
+            "totalAmount": "कुल रकम",
+            "interestAmount": "ब्याज रकम",
+            "interestRate": "इंटरेस्ट रेट"
+        },
+        "details": {
+            "borrower": "उधार लेने वाला",
+            "phone": "मोबाइल नंबर",
+            "principalAmount": "असली रकम",
+            "interestRate": "इंटरेस्ट रेट",
+            "interestType": "ब्याज का प्रकार",
+            "startDate": "शुरू की तारीख",
+            "dueDate": "देय तारीख",
+            "paymentType": "पेमेंट प्रकार",
+            "notes": "नोट्स"
+        },
+        "modal": {
+            "title": "पेमेंट एंट्री जोड़ें",
+            "amountReceived": "प्राप्त रकम",
+            "amountPlaceholder": "रकम दर्ज करें",
+            "paymentDate": "पेमेंट तारीख",
+            "max": "अधिकतम",
+            "cancel": "रद्द करें",
+            "addPayment": "पेमेंट जोड़ें",
+            "adding": "जोड़ रहा है...",
+            "errorInvalidAmount": "कृपया सही रकम दर्ज करें",
+            "errorExceedsAmount": "रकम इससे अधिक नहीं हो सकती"
+        },
+        "ledger": {
+            "title": "ट्रांज़ैक्शन लेजर",
+            "date": "तारीख",
+            "particulars": "विवरण",
+            "out": "जमा",
+            "in": "प्राप्त",
+            "balance": "बकाया",
+            "loanDisbursed": "लोन दिया गया",
+            "paymentReceived": "पेमेंट प्राप्त",
+            "interestTillDate": "अब तक का ब्याज",
+            "totalBalance": "कुल बकाया"
+        },
+        "actions": {
+            "addPaymentEntry": "पेमेंट एंट्री जोड़ें",
+            "markAsPaid": "पूरा भुगतान मार्क करें",
+            "sendWhatsApp": "व्हाट्सऐप रिमाइंडर भेजें"
+        },
+        "status": {
+            "loading": "ट्रांज़ैक्शन लोड हो रहा है...",
+            "notFound": "ट्रांज़ैक्शन नहीं मिला",
+            "backToTransactions": "ट्रांज़ैक्शन पर वापस जाएं"
+        },
+        "whatsapp": {
+            "message": "हाय {{name}}, यह रिमाइंडर {{lender}} की ओर से है। आपका बकाया {{balance}} है, लोन राशि {{amount}} जो {{date}} को लिया गया था। आपकी देय तारीख {{dueDate}} है। कृपया समय पर भुगतान करें।"
+        }
+    },
+    "add": {
+        "title": "नया लोन जोड़ें",
+        "subtitle": "ब्याज के साथ नया लोन दर्ज करें",
+        "sections": {
+            "borrower": "उधार लेने वाले की जानकारी",
+            "loan": "लोन की जानकारी"
+        },
+        "fields": {
+            "name": "नाम",
+            "phone": "मोबाइल नंबर",
+            "photo": "सुरक्षा सामान की फोटो",
+            "amount": "राशि",
+            "rate": "ब्याज (%)",
+            "cycle": "ब्याज समय",
+            "startDate": "शुरू की तारीख",
+            "dueDate": "देने की तारीख",
+            "paymentType": "पेमेंट तरीका",
+            "notes": "नोट्स"
+        },
+        "placeholders": {
+            "phone": "+91 98765XXXXX",
+            "notes": "इस लोन के बारे में कुछ लिखें..."
+        },
+        "buttons": {
+            "uploadPhoto": "गैलरी से फोटो लें",
+            "takePhoto": "कैमरा से फोटो लें",
+            "changePhoto": "फोटो बदलें",
+            "whatsapp": "व्हाट्सऐप पर भेजें",
+            "addAnother": "एक और लोन जोड़ें",
+            "goHome": "डैशबोर्ड पर जाएं",
+            "save": "लोन सेव करें",
+            "saving": "लोन सेव हो रहा है..."
+        },
+        "errors": {
+            "nameRequired": "नाम जरूरी है",
+            "phoneRequired": "मोबाइल नंबर जरूरी है",
+            "amountRequired": "राशि दर्ज करें",
+            "amountInvalid": "राशि 0 से ज्यादा होनी चाहिए",
+            "startRequired": "शुरू की तारीख जरूरी है",
+            "dueRequired": "देने की तारीख जरूरी है"
+        },
+        "summary": {
+            "title": "लोन का सारांश",
+            "days": "कुल दिन",
+            "totalInterest": "कुल ब्याज",
+            "payable": "कुल देय राशि"
+        },
+        "success": {
+            "title": "लोन सेव हो गया!",
+            "subtitle": "आपका लोन सफलतापूर्वक सेव हो गया"
+        }
+    },
+    "overdue": {
+        "title": "लेट भुगतान",
+        "loading": "लेट भुगतान लोड हो रहे हैं...",
+        "noOverdueTitle": "कोई लेट भुगतान नहीं 🎯",
+        "noOverdueSub": "बहुत बढ़िया! सभी भुगतान समय पर हैं।"
+    }
+}
